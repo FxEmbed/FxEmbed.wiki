@@ -178,7 +178,7 @@ Data for a single photo in a Tweet
 
 ## APIMosaicPhoto
 
-Data for stitching photos together
+Data for the mosaic service, which stitches photos together
 
 `type` 'mosaic_photo' - This can help compare items in a pool of media
 
