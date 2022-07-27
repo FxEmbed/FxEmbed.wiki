@@ -67,7 +67,7 @@ The container of all the information for a Tweet
 
 `created_at` string - Date/Time in UTC when the Tweet was created
 
-`created_timestamp` number - Milliseconds since UNIX epoch of when Tweet was created 
+`created_timestamp` number - Seconds since UNIX epoch of when Tweet was created 
 
 `color` string - Dominant color pulled from either Tweet media or from the author's profile picture.
 
