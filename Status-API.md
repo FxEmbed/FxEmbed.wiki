@@ -25,6 +25,8 @@ Returns a JSON object. Here is a sample:
     "tweet": {
         "url": "https://twitter.com/dangeredwolf/status/1548602399862013953",
         "text": "I made my first ever TikTok....",
+        "created_at": "Sun Jul 17 09:35:58 +0000 2022",
+        "created_timestamp":1658050558,
         "author": {
             "name": "dangered wolf",
             "screen_name": "dangeredwolf",
@@ -46,6 +48,7 @@ Returns a JSON object. Here is a sample:
                     "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1548602342488129536/pu/img/V_1u5Nv5BwKBynwv.jpg",
                     "width": 720,
                     "height": 1280,
+                    "duration": 25.133,
                     "format": "video/mp4",
                     "type": "video"
                 }
