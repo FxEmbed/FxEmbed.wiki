@@ -40,14 +40,16 @@ Returns a JSON object. Here is a sample:
         "lang": "en",
         "replying_to": null,
         "media": {
-            "video": {
-                "url": "https://video.twimg.com/ext_tw_video/1548602342488129536/pu/vid/720x1280/I_D3svYfjBl7_xGS.mp4?tag=14",
-                "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1548602342488129536/pu/img/V_1u5Nv5BwKBynwv.jpg",
-                "width": 720,
-                "height": 1280,
-                "format": "video/mp4",
-                "type": "video"
-            }
+            "videos": [
+                {
+                    "url": "https://video.twimg.com/ext_tw_video/1548602342488129536/pu/vid/720x1280/I_D3svYfjBl7_xGS.mp4?tag=14",
+                    "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1548602342488129536/pu/img/V_1u5Nv5BwKBynwv.jpg",
+                    "width": 720,
+                    "height": 1280,
+                    "format": "video/mp4",
+                    "type": "video"
+                }
+            ]
         }
     }
 }
@@ -104,7 +106,7 @@ The container of all the information for a Tweet
   
 &nbsp;&nbsp;&nbsp;&nbsp;`photos`? [APIPhoto](#apiphoto)[] - An Array of photos from a Tweet
   
-&nbsp;&nbsp;&nbsp;&nbsp;`video`? [APIVideo](#apivideo) - The video of a Tweet
+&nbsp;&nbsp;&nbsp;&nbsp;`videos`? [APIVideo](#apivideo)[] - An Array of videos from a Tweet
   
 &nbsp;&nbsp;&nbsp;&nbsp;`mosaic`? [APIMosaicPhoto](#apimosaicphoto) - Corresponding Mosaic information for a Tweet
   
@@ -145,6 +147,8 @@ Data for external media, currently only video.
 `height` number - Video height in pixels
 
 `width` number - Video width in pixels
+
+`duration` number - Video duration in seconds
 
 ## APIPoll
 
