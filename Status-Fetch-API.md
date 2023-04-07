@@ -40,6 +40,7 @@ Returns a JSON object. Here is a sample:
         "color": "#0a7c2f",
         "twitter_card": "player",
         "lang": "en",
+        "source": "Twitter for iPhone",
         "replying_to": null,
         "media": {
             "videos": [
@@ -85,6 +86,8 @@ The container of all the information for a Tweet
 `twitter_card` (`'tweet'` | `'summary'` | `'summary_large_image'` | `'player'`) - Corresponds to proper embed container for Tweet, which is used by FixTweet for our official embeds. 
 
 `author` [APIAuthor](#apiauthor) - Author of the tweet
+
+`source` string - Tweet source (i.e. Twitter for iPhone)
 
 ### Interaction counts
 
