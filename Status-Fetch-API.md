@@ -42,6 +42,7 @@ Returns a JSON object. Here is a sample:
         "lang": "en",
         "source": "Twitter for iPhone",
         "replying_to": null,
+        "replying_to_status": null,
         "media": {
             "videos": [
                 {
@@ -82,6 +83,8 @@ The container of all the information for a Tweet
 `lang` string | null - Language that Twitter detects a Tweet is. May be null is unknown.
 
 `replying_to` string | null - Screen name of person being replied to, or null
+
+`replying_to_status` string | null - Tweet ID snowflake being replied to, or null
 
 `twitter_card` (`'tweet'` | `'summary'` | `'summary_large_image'` | `'player'`) - Corresponds to proper embed container for Tweet, which is used by FixTweet for our official embeds. 
 
