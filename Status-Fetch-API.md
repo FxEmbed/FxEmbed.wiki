@@ -37,6 +37,7 @@ Returns a JSON object. Here is a sample:
         "replies": 9,
         "retweets": 3,
         "likes": 46,
+        "views": 342,
         "color": "#0a7c2f",
         "twitter_card": "player",
         "lang": "en",
@@ -99,6 +100,8 @@ The container of all the information for a Tweet
 `retweets` number - Retweet count
 
 `replies` number - Reply count
+
+`views` number | null - View count, returns null if view count is not available (i.e. older Tweets)
 
 ### Embeds
 
