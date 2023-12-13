@@ -81,7 +81,7 @@ The container of all the information for a Tweet
 
 `created_timestamp` number - Seconds since UNIX epoch of when Tweet was created 
 
-`color` string - Dominant color pulled from either Tweet media or from the author's profile picture.
+`color` string - Dominant color pulled from either Tweet media or from the author's profile picture. (**DEPRECATED**: This feature no longer works and will be removed in the next API version)
 
 `lang` string | null - Language that Twitter detects a Tweet is. May be null is unknown.
 
@@ -115,6 +115,8 @@ The container of all the information for a Tweet
 
 
 **`media? {`** - Containing object containing references to photos, videos, or external media
+
+&nbsp;&nbsp;&nbsp;&nbsp;`all`? [APIVideo](#apivideo)[] - An Array containing media from a Tweet, preserving its order even with Tweets that contain both photos and videos
 
 &nbsp;&nbsp;&nbsp;&nbsp;`external`? [APIExternalMedia](#apiexternalmedia) - Refers to external media, such as YouTube embeds
   
